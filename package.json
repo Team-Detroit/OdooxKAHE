@@ -7,9 +7,9 @@
     "node": ">=20.0.0"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build --outDir dist --emptyOutDir",
-    "start": "vite preview --port $PORT",
+    "dev": "node init && vite",
+    "build": "node init && vite build --outDir dist --emptyOutDir",
+    "start": "node init && vite preview --port $PORT",
     "preview": "vite preview",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
